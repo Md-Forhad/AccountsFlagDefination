@@ -1,0 +1,8 @@
+
+AD_FLAG = 37 => [AD_NAME] = Payment Receive (Patient) =>  [AD_CODE] = 010108000001        => [FlAG CODE] = GIMD = General Inventory Master (FINISHED MATERIALS) Debit (last "D" define hit into debit amount)
+AD_FLAG = 4 => [AD_NAME] = Sales Revenue =>  [AD_CODE] = 030101001
+
+AD_FLAG = 34 => [AD_NAME] = Issue Expenses =>  [AD_CODE] = 040601000001                   => [FlAG CODE] = GIMD = General Inventory Master (FINISHED MATERIALS) Debit (last "D" define hit into debit amount)
+AD_FLAG = 3 => [AD_NAME] = STOCK OF GOODS (FINISHED MATERIALS) =>  [AD_CODE] = 010301001  => [FlAG CODE] = GIMPC = General Inventory Master (FINISHED MATERIALS) Credit (last "C" define hit into credit amount)
+AD_FLAG = 20 => [AD_NAME] = STOCK OF GOODS (RAW MATERIALS) =>  [AD_CODE] = 010302002      => [FlAG CODE] = GIMRC = General Inventory Master (RAW MATERIALS) Credit (last "C" define hit into credit amount)
+AD_FLAG = 30 => [AD_NAME] = STOCK OF GOODS (GENERAL ITEM) =>  [AD_CODE] = 010303000001    => [FlAG CODE] = GIMGC = General Inventory Master (GENERAL ITEM)  Credit (last "C" define hit into credit amount)
